@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
@@ -6,9 +6,32 @@ import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
+  const [apiStatus, setApiStatus] = useState('Checking...')
 
-  return (
-    <>
+useEffect(() => {
+  fetch('http://localhost:5000/api/health')
+    .then((response) => response.json())
+    .then((data) => {
+      setApiStatus(data.message)
+    })
+    .catch(() => {
+      setApiStatus('API Disconnected')
+    })
+}, [])
+
+ return (
+  <>
+    <nav>
+      <h2>StyleNest</h2>
+
+      <div>
+        <a href="/">Home</a>
+        <a href="/products">Products</a>
+        <a href="/cart">Cart</a>
+      </div>
+
+      <span className="api-status">{apiStatus}</span>
+    </nav>
       <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
