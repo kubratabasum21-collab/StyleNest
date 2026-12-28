@@ -1,7 +1,27 @@
-# ShopEase – Project Brief
+StyleNest-Project Brief
 
-1. ShopEase is an e-commerce website for selling products online.
-2. Customers can browse and purchase products through the website.
-3. Feature 1: User registration and login.
-4. Feature 2: Browse products and view product details.
-5. Feature 3: Add products to cart and complete checkout.
+Features
+
+Home Page: Attractive homepage with fashion banners, trending products, new arrivals, and special offers.
+
+Shop Page: Browse and explore all available fashion products.
+
+Women’s Collection: View women's clothing and fashion items.
+
+Men’s Collection: View men's clothing and fashion items.
+
+Product Details: Display product images, prices, descriptions, and available sizes.
+
+Wishlist: Save favourite products for future purchases.
+
+Shopping Cart: Add, remove, and manage products in the cart.
+
+User Registration and Login: Create an account and log in securely.
+
+Checkout: Enter delivery details and place orders.
+
+My Orders: View previous and current orders.
+
+About Us: Display information about the StyleNest brand.
+
+Contact Us: Provide a contact form for customer enquiries.
