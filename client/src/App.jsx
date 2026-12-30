@@ -1,3 +1,5 @@
+```jsx
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
 import { useState, useEffect } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
@@ -8,42 +10,45 @@ function App() {
   const [count, setCount] = useState(0)
   const [apiStatus, setApiStatus] = useState('Checking...')
 
-useEffect(() => {
-  fetch('http://localhost:5000/api/health')
-    .then((response) => response.json())
-    .then((data) => {
-      setApiStatus(data.message)
-    })
-    .catch(() => {
-      setApiStatus('API Disconnected')
-    })
-}, [])
+  useEffect(() => {
+    fetch('http://localhost:5000/api/health')
+      .then((response) => response.json())
+      .then((data) => {
+        setApiStatus(data.message)
+      })
+      .catch(() => {
+        setApiStatus('API Disconnected')
+      })
+  }, [])
 
- return (
-  <>
-    <nav>
-      <h2>StyleNest</h2>
+  return (
+    <BrowserRouter>
+      <nav>
+        <h2>StyleNest</h2>
 
-      <div>
-        <a href="/">Home</a>
-        <a href="/products">Products</a>
-        <a href="/cart">Cart</a>
-      </div>
+        <div>
+          <Link to="/">Home</Link>
+          <Link to="/products">Products</Link>
+          <Link to="/cart">Cart</Link>
+        </div>
 
-      <span className="api-status">{apiStatus}</span>
-    </nav>
+        <span className="api-status">{apiStatus}</span>
+      </nav>
+
       <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
+
         <div>
           <h1>Get started</h1>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
         </div>
+
         <button
           type="button"
           className="counter"
@@ -77,6 +82,7 @@ useEffect(() => {
             </li>
           </ul>
         </div>
+
         <div id="social">
           <svg className="icon" role="presentation" aria-hidden="true">
             <use href="/icons.svg#social-icon"></use>
@@ -86,11 +92,7 @@ useEffect(() => {
           <ul>
             <li>
               <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
+                <svg className="button-icon" role="presentation" aria-hidden="true">
                   <use href="/icons.svg#github-icon"></use>
                 </svg>
                 GitHub
@@ -98,11 +100,7 @@ useEffect(() => {
             </li>
             <li>
               <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
+                <svg className="button-icon" role="presentation" aria-hidden="true">
                   <use href="/icons.svg#discord-icon"></use>
                 </svg>
                 Discord
@@ -110,11 +108,7 @@ useEffect(() => {
             </li>
             <li>
               <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
+                <svg className="button-icon" role="presentation" aria-hidden="true">
                   <use href="/icons.svg#x-icon"></use>
                 </svg>
                 X.com
@@ -122,11 +116,7 @@ useEffect(() => {
             </li>
             <li>
               <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
+                <svg className="button-icon" role="presentation" aria-hidden="true">
                   <use href="/icons.svg#bluesky-icon"></use>
                 </svg>
                 Bluesky
@@ -138,8 +128,9 @@ useEffect(() => {
 
       <div className="ticks"></div>
       <section id="spacer"></section>
-    </>
+    </BrowserRouter>
   )
 }
 
 export default App
+```

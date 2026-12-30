@@ -211,3 +211,117 @@ nav a {
   font-weight: bold;
 }
 
+/* StyleNest Fashion Theme */
+
+body {
+  background-color: #fff8f5;
+  color: #3b2630;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  background-color: #ffffff;
+  padding: 20px 40px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+nav h2 {
+  color: #c45b7c;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: #3b2630;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #c45b7c;
+}
+
+.api-status {
+  background-color: #fce4ec;
+  color: #c45b7c;
+  border-radius: 20px;
+}
+
+/* Hero Section */
+
+#center {
+  background: linear-gradient(135deg, #fff1f2, #fff8f5);
+  min-height: 450px;
+  padding: 40px 20px;
+}
+
+#center h1 {
+  color: #a83f65;
+  font-size: 42px;
+  text-align: center;
+}
+
+#center p {
+  color: #76515f;
+  font-size: 17px;
+  text-align: center;
+}
+
+.counter {
+  background-color: #c45b7c;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+}
+
+.counter:hover {
+  background-color: #a83f65;
+}
+
+/* Other Sections */
+
+#next-steps {
+  background-color: #ffffff;
+}
+
+#next-steps h2 {
+  color: #c45b7c;
+}
+
+#next-steps p {
+  color: #76515f;
+}
+
+#next-steps ul a {
+  background-color: #fff1f2;
+  color: #a83f65;
+}
+
+#next-steps ul a:hover {
+  box-shadow: 0 4px 12px rgba(196, 91, 124, 0.2);
+}
+
+#spacer {
+  background-color: #fff8f5;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  nav a {
+    margin: 0 6px;
+  }
+
+  #center h1 {
+    font-size: 30px;
+  }
+}
+
